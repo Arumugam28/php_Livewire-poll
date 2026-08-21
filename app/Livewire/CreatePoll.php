@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Livewire;
+namespace App\Http\Livewire;
 
 use App\Models\Poll;
 use Livewire\Component;
@@ -53,5 +53,6 @@ class CreatePoll extends Component
                     ->all()
             );
         $this->reset(['title', 'options']);
+        $this->emit('pollCreated');
     }
 }
